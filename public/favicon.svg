@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" height="200" width="200">
+  <title>Luxury Dark G Avatar</title>
+  
+  
+  <circle fill="#0F0F0F" r="100" cy="100" cx="100"></circle>
+  
+  
+  <text stroke-width="16" stroke="#0A0A0A" paint-order="stroke fill" letter-spacing="-6" font-weight="900" font-size="155" font-family="Georgia, 'Times New Roman', serif" fill="#E8C670" alignment-baseline="central" text-anchor="middle" y="100" x="100">G</text>
+  
+  
+  <text opacity="0.28" letter-spacing="-6" font-weight="900" font-size="155" font-family="Georgia, 'Times New Roman', serif" fill="#F4E8C1" alignment-baseline="central" text-anchor="middle" y="100" x="100">G</text>
+</svg>
